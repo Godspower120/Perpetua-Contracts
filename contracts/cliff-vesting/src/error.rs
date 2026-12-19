@@ -75,6 +75,8 @@ pub enum Error {
     // --- Configuration ---
     /// A configuration value was out of its valid range.
     InvalidConfig = 25,
+    /// Parallel batch vectors have mismatched lengths.
+    LengthMismatch = 26,
 }
 
 #[cfg(test)]
